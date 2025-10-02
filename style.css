@@ -1,0 +1,72 @@
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font: 400 15px/1.8 "Lato", sans-serif;
+    color: White;
+}
+
+.cd-logo,
+.kitchen-equipment,
+.cake-ingrediants {
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #642580;
+    background-size: cover;
+    min-height: 100%;
+    background-attachment: fixed;
+    opacity: 0.7;
+    min-height: 50%;
+}
+
+.cd-logo {
+    background-image: url("picture/CoderDojo.png");
+    min-height: 100%;
+    background-size: auto;
+}
+
+h3 {
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font: 20px "Lato", sans-serif;
+    color: white;
+    text-align: center
+}
+
+.textSection {
+    background-color: #642580;
+    padding: 50px 80px;
+}
+
+.kitchen-equipment {
+    background-image: url("picture/utensils.JPG");
+}
+
+.cake-ingrediants {
+    background-image: url("picture/ingredients.jpg");
+}
+
+.caption {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    text-align: center;
+}
+
+.border {
+    background-color: silver;
+    color: antiquewhite;
+    padding: 18px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+@media only screen and(max-device-width :1024px) {
+
+    .cd-logo,
+    .kitchen-equipment,
+    .cake-ingrediants {
+        background-attachment: scroll;
+    }
+}
